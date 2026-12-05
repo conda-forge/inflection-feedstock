@@ -1,4 +1,4 @@
-{% set version = "0.6.0" %}
+{% set version = "0.6.1" %}
 
 package:
   name: inflection
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/i/inflection/inflection-{{ version }}.tar.gz
-  sha256: 20ce4044e39b0d12a53ad63a1056a8e1faa9813b50c33a4109949e4510093559
+  sha256: 8ae5f93bb0fc7c52afad1988f3730b3d8c56cde9dbc16effcd9b874310e3fdd3
 
 build:
   number: 0
